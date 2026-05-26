@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Raghu Portfolio</title>
+
+  <link rel="stylesheet" href="style.css"/>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav class="navbar">
+    <div class="logo">Raghu Portfolio</div>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+
+      <h1>
+        Hi, I'm <span>Raghu</span>
+      </h1>
+
+      <h2>Full Stack Web Developer</h2>
+
+      <p>
+        I am a passionate Web Developer specialized in creating modern,
+        responsive, and user-friendly websites. I build attractive
+        frontend interfaces, scalable backend systems, and complete
+        eCommerce platforms with smooth user experiences across all
+        devices.
+      </p>
+
+      <div class="hero-buttons">
+        <button>Hire Me</button>
+        <button class="outline"><a style="text-decoration: none; color: white;" href="#projects">View Projects</a></button>
+      </div>
+
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="">
+    </div>
+
+  </section>
+
+  <!-- SKILLS SECTION -->
+
+  <section class="skills" id="skills">
+
+    <h1 class="section-title">My Skills</h1>
+
+    <div class="skills-container">
+
+      <div class="skill-card">
+        <h2>HTML</h2>
+        <p>
+          Strong understanding of semantic HTML structure for building
+          responsive and SEO-friendly web pages.
+        </p>
+      </div>
+
+      <div class="skill-card">
+        <h2>CSS</h2>
+        <p>
+          Skilled in responsive layouts, animations, gradients,
+          flexbox, grid systems, and modern UI designs.
+        </p>
+      </div>
+
+      <div class="skill-card">
+        <h2>JavaScript</h2>
+        <p>
+          Building interactive websites with dynamic functionalities,
+          smooth animations, and engaging user experiences.
+        </p>
+      </div>
+
+      <div class="skill-card">
+        <h2>React</h2>
+        <p>
+          Creating reusable frontend components and scalable
+          single-page applications with responsive design.
+        </p>
+      </div>
+
+      <div class="skill-card">
+        <h2>Flask</h2>
+        <p>
+          Developing backend APIs and Python-based web applications
+          with secure and scalable architecture.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PROJECT SECTION -->
+
+<section class="projects" id="projects">
+
+  <h1 class="section-title">Projects</h1>
+
+  <div class="projects-container">
+
+    <!-- PROJECT CARD -->
+     <div class="project-card">
+
+        <div class="project-inner">
+
+            <!-- FRONT SIDE -->
+
+            <div class="project-front">
+
+            <img
+                src="https://images.unsplash.com/photo-1542838132-92c53300491e"
+                alt="Vegetable Shop"
+            >
+
+            <div class="project-name">
+
+                <h2>FreshCart</h2>
+
+                <p>
+                Modern Vegetable Shop eCommerce Website
+                </p>
+
+            </div>
+
+            </div>
+
+            <!-- BACK SIDE -->
+
+            <div class="project-back">
+
+            <div class="project-back-content">
+
+                <h2>FreshCart</h2>
+
+                <p class="desc">
+                A premium responsive vegetable eCommerce website
+                designed for seamless online shopping experiences
+                with elegant modern UI and optimized performance.
+                </p>
+
+                <div class="tech-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Flask</span>
+                </div>
+
+                <button type="button" id="viewProjectBtn">
+                View Full Project
+                </button>
+
+            </div>
+
+            </div>
+
+        </div>
+
+        </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PROJECT MODAL -->
+
+<div class="modal" id="modal">
+
+  <div class="modal-content">
+
+    <span class="close" onclick="closeModal()">
+      &times;
+    </span>
+
+    <h1 style="font-size: 30px;">FreshCart Vegetable eCommerce Website</h1>
+
+    <img
+      src="https://images.unsplash.com/photo-1542838132-92c53300491e"
+      class="main-image"
+      alt=""
+    >
+
+    <h2>Project Overview</h2>
+
+    <p>
+      FreshCart is a fully responsive vegetable shop eCommerce website
+      designed for seamless online shopping experiences. The website
+      allows customers to browse vegetables, add products to cart,
+      place orders, and access product details with a smooth and
+      modern user interface.
+    </p>
+
+    <h2>Technologies Used</h2>
+
+    <div class="tech-list">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Flask</span>
+      <span>REST API</span>
+    </div>
+
+    <h2>Website Features</h2>
+
+    <div class="features">
+
+      <div class="feature-box">
+        <h3>Responsive Design</h3>
+        <p>
+          Fully optimized for desktop, tablet, and mobile devices.
+        </p>
+      </div>
+
+      <div class="feature-box">
+        <h3>Shopping Cart</h3>
+        <p>
+          Customers can add products to cart and manage orders easily.
+        </p>
+      </div>
+
+      <div class="feature-box">
+        <h3>Modern UI</h3>
+        <p>
+          Attractive layout with smooth animations and modern styling.
+        </p>
+      </div>
+
+      <div class="feature-box">
+        <h3>Backend Integration</h3>
+        <p>
+          Flask backend used for handling products and orders.
+        </p>
+      </div>
+
+    </div>
+
+    <h2>Project Screenshots</h2>
+
+    <div class="screenshots">
+
+      <img
+        src="https://images.unsplash.com/photo-1542838132-92c53300491e"
+        alt=""
+      >
+
+      <img
+        src="https://images.unsplash.com/photo-1488459716781-31db52582fe9"
+        alt=""
+      >
+
+      <img
+        src="https://images.unsplash.com/photo-1516594798947-e65505dbb29d"
+        alt=""
+      >
+
+    </div>
+
+    <a href="#" class="website-link">
+      Visit Website
+    </a>
+
+  </div>
+
+</div>
+
+  <!-- CONTACT SECTION -->
+
+<!-- CONTACT SECTION -->
+
+<!-- CONTACT SECTION -->
+
+<section class="contact" id="contact">
+
+  <h1 class="section-title">Let's Connect</h1>
+
+  <div class="contact-container">
+
+    <!-- EMAIL -->
+
+    <a
+      href="https://mail.google.com/mail/?view=cm&fs=1&to=raghumoorthy0706@gmail.com"
+      target="_blank"
+      class="contact-box"
+    >
+
+      <i class="fa-solid fa-envelope"></i>
+
+      <h3>Email Me</h3>
+
+      <p>raghumoorthy0706@gmail.com</p>
+
+    </a>
+
+    <!-- PHONE -->
+
+    <a
+      href="tel:+918248793837"
+      class="contact-box"
+    >
+
+      <i class="fa-solid fa-phone"></i>
+
+      <h3>Call Me</h3>
+
+      <p>+91 8248793837</p>
+
+    </a>
+
+    <!-- WHATSAPP -->
+
+    <a
+      href="https://wa.me/918248793837"
+      target="_blank"
+      class="contact-box"
+    >
+
+      <i class="fa-brands fa-whatsapp"></i>
+
+      <h3>WhatsApp</h3>
+
+      <p>Chat Directly</p>
+
+    </a>
+
+  </div>
+
+  <!-- SOCIAL ICONS -->
+
+  <div class="social-links">
+
+    <a
+      href="https://linkedin.com"
+      target="_blank"
+    >
+      <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+
+    <a
+      href="https://github.com"
+      target="_blank"
+    >
+      <i class="fa-brands fa-github"></i>
+    </a>
+
+    <a
+      href="https://instagram.com"
+      target="_blank"
+    >
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+
+  </div>
+
+</section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>
+      © 2026 Raghu Portfolio | All Rights Reserved
+    </p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
